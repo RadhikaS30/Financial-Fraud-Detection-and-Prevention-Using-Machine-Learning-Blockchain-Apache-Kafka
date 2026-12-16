@@ -1,0 +1,74 @@
+Classification Report
+
+Precision Fraud: 0.70
+Recall Fraud: 0.89
+F1 Score Fraud: 0.78
+
+ROC AUC: 0.9837
+
+Confusion Matrix:
+[[56826 38]
+ [11 87]]
+
+ multi dataset runner
+ (.venv) PS D:\Fraud_Detection_Project> python multi_dataset_runner.py                                                                  
+                              Project> 
+============================================================
+Training CreditCard
+============================================================
+Original Shape: (284807, 31)
+
+Training XGBoost...
+XGBoost ROC-AUC: 0.9822
+
+Training CatBoost...
+CatBoost ROC-AUC: 0.9808
+
+============================================================
+Training PaySim
+============================================================
+Original Shape: (6362620, 11)
+Sampled Shape: (300000, 11)
+
+Training XGBoost...
+XGBoost ROC-AUC: 0.9979
+
+Training CatBoost...
+CatBoost ROC-AUC: 0.9977
+
+============================================================
+Training PS_20174392719
+============================================================
+Original Shape: (6362620, 11)
+Sampled Shape: (300000, 11)
+
+Training XGBoost...
+XGBoost ROC-AUC: 0.9979
+
+Training CatBoost...
+CatBoost ROC-AUC: 0.9977
+
+============================================================
+Training BankSim
+============================================================
+Original Shape: (594643, 10)
+Sampled Shape: (300000, 10)
+
+Training XGBoost...
+XGBoost ROC-AUC: 0.9379
+
+Training CatBoost...
+CatBoost ROC-AUC: 0.9425
+
+Final Results
+          Dataset     Model  Accuracy  Precision    Recall        F1   ROC_AUC
+0      CreditCard   XGBoost  0.998999   0.656489  0.877551  0.751092  0.982159
+1      CreditCard  CatBoost  0.998543   0.548387  0.867347  0.671937  0.980843
+0          PaySim   XGBoost  0.994200   0.175481  0.935897  0.295547  0.997901
+1          PaySim  CatBoost  0.990367   0.115385  0.961538  0.206044  0.997728
+0  PS_20174392719   XGBoost  0.994200   0.175481  0.935897  0.295547  0.997901
+1  PS_20174392719  CatBoost  0.990367   0.115385  0.961538  0.206044  0.997728
+0         BankSim   XGBoost  0.956117   0.196197  0.864525  0.319814  0.937901
+1         BankSim  CatBoost  0.954817   0.193548  0.879888  0.317300  0.942520
+
+multi_dataset_results.csv saved successfully

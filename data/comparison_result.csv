@@ -1,0 +1,2 @@
+Model,Accuracy,Precision_Fraud,Recall_Fraud,F1_Fraud,ROC_AUC,False_Positives,False_Negatives,timestamp
+RandomForest_SMOTE,0.9991397773954567,0.696,0.8877551020408163,0.7802690582959642,0.9836654660457317,38,11,2026-06-19 11:58:41.815144
